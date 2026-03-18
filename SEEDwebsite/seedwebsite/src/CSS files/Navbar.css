@@ -1,0 +1,137 @@
+
+
+
+.header {
+    position: fixed;
+    top: 5px;
+    left: 0;
+    width: 100%;
+    padding: 5px 30px;
+    background: rgba(0, 0, 0, 0.14);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    column-gap: 40px;
+    max-width: 100%;
+    margin: 0 auto;
+    /* From https://css.glass */
+
+    border-radius: 30px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(3.3px);
+    -webkit-backdrop-filter: blur(3.3px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.header2 {
+    display: flex;
+    width: 40%;
+    
+
+}
+
+.logo {
+    text-align: left;
+    font-size: 32px;
+    color: white;
+    font-weight: 700;
+    justify-content: space-between;
+    margin-left: -150px;
+    position:relative;
+    top: 20px;
+    font-family: jost;
+    
+}
+
+
+
+.navBar a {
+    position: relative;
+    font-size: 18px;
+    color: white;
+    font-weight: 500;
+    margin-left: 50px;
+    font-family: jost;
+}
+
+.navBar a::before {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #fff;
+    transition: .3s;
+}
+
+.navBar a:hover::before {
+    
+    width: 100%;
+
+}
+
+/* Hamburger button */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 10px;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+/* Mobile styles */
+@media (max-width: 768px) {
+    .header {
+        padding: 5px 15px;
+    }
+
+    .header2 {
+        width: auto;
+    }
+
+    .logo {
+        font-size: 24px;
+        margin-left: 0;
+        top: 0;
+    }
+
+    .navBar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        flex-direction: column;
+        padding: 20px;
+        border-radius: 0 0 30px 30px;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(3.3px);
+        -webkit-backdrop-filter: blur(3.3px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .navBar.open {
+        display: flex;
+    }
+
+    .navBar a {
+        margin: 10px 0;
+        margin-left: 0;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
