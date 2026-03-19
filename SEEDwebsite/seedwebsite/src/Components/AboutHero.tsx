@@ -15,7 +15,7 @@ const AboutUs = () => {
         <div className="aboutcontent">
             <br></br>
             <br></br>
-            <h1 className="flex justify-items-center ">Not About Us</h1>
+            <h1 className="flex justify-items-center ">About Us</h1>
         </div>
     </div>
 
